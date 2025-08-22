@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Krishna Electrical</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="LOGO.png" alt="Ke Logo" class="logo-img" />
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  <nav id="mainNav">
+    <ul>
+      <li><a href="#home1">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home1">
+  <div class="hero-content">
+    <h2>Powering Your World with Excellence</h2>
+    <p>Trusted Electrical Solutions for Homes & Businesses</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="service-list">
+    <div class="service">
+      <h3>Installation</h3>
+      <p>Residential and Commercial Electrical Installation</p>
+    </div>
+    <div class="service">
+      <h3>Maintenance</h3>
+      <p>24/7 Repair and Maintenance Support</p>
+    </div>
+    <div class="service">
+      <h3>Home Automation</h3>
+      <p>Smart Home Electrical Solutions</p>
+    </div>
+    <div class="service">
+      <h3>Consulting</h3>
+      <p>Expert Advice for Safe and Efficient Power</p>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <h2>Our Projects</h2>
+  <div class="project-slider">
+    <!-- Project 1 -->
+    <div class="project" onclick="openGallery('project1')">
+      <img src="pic 2.jpeg" alt="Project 1">
+      <h3>Office Wiring</h3>
+      <p>Full electrical setup for 5-floor corporate building.</p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project" onclick="openGallery('project2')">
+      <img src="pic 2.jpeg" alt="Project 2">
+      <h3>Smart Villa</h3>
+      <p>Integrated automation and safety system installation.</p>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project" onclick="openGallery('project3')">
+      <img src="pic 2.jpeg" alt="Project 3">
+      <h3>Retail Store</h3>
+      <p>Lighting and power distribution for large showroom.</p>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project" onclick="openGallery('project4')">
+      <img src="pic 2.jpeg" alt="Project 4">
+      <h3>Automation Factory</h3>
+      <p>Feel the environment</p>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">&times;</span>
+  <div class="lightbox-content">
+    <img id="lightbox-img" src="" alt="">
+  </div>
+  <a class="prev" onclick="changeLightboxImage(-1)">&#10094;</a>
+  <a class="next" onclick="changeLightboxImage(1)">&#10095;</a>
+</div>
+
+<!-- GALLERY SECTION -->
+<section class="gallery" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="pic 2.jpeg" alt="Gallery 1" onclick="openLightboxFromGallery(this)">
+    <img src="pic 3.jpeg" alt="Gallery 2" onclick="openLightboxFromGallery(this)">
+    <img src="pic 4.jpeg" alt="Gallery 5" onclick="openLightboxFromGallery(this)">
+    <img src="pic 3.jpeg" alt="Gallery 2" onclick="openLightboxFromGallery(this)">
+    <img src="pic 2.jpeg" alt="Gallery 5" onclick="openLightboxFromGallery(this)">
+    <img src="pic 4.jpeg" alt="Gallery 5" onclick="openLightboxFromGallery(this)">
+    <img src="pic 3.jpeg" alt="Gallery 2" onclick="openLightboxFromGallery(this)">
+    <img src="pic 2.jpeg" alt="Gallery 2" onclick="openLightboxFromGallery(this)">
+    <img src="pic 3.jpeg" alt="Gallery 2" onclick="openLightboxFromGallery(this)">
+    <img src="pic 2.jpeg" alt="Gallery 4" onclick="openLightboxFromGallery(this)">
+    <img src="pic 4.jpeg" alt="Gallery 5" onclick="openLightboxFromGallery(this)">
+    <img src="pic 3.jpeg" alt="Gallery 2" onclick="openLightboxFromGallery(this)">
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <h2>Customer Reviews</h2>
+  <div class="review">
+    <p>"Excellent service and prompt support. Highly recommend!"</p>
+    <strong>- Mayank Arora.</strong>
+  </div>
+  <div class="review">
+    <p>"Professional and clean work. Our go-to electricians!"</p>
+    <strong>- Sanjay Rathod.</strong>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Us</h2>
+  <div class="about-container">
+    <img src="LOGO.png" alt="About Krishna Electrical">
+    <div>
+      <p>With over 10 years of experience, Krishna Electrical has built a reputation for quality, safety, and innovation. We provide reliable electrical solutions for homes, offices, and industrial setups across the region.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <div class="contact-details" style="text-align:center; margin-top:20px;">
+    <p>Email: krishna.electricals4164@gmail.com</p>
+    <p>Phone: +91-9876543210</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Krishna Electrical. All rights reserved, Made By ASHU❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
